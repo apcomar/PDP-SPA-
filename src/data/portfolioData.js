@@ -6,7 +6,7 @@
   location: "Taguig, Metro Manila, Philippines",
   email: "arnie.omar@example.com",
   githubUrl: "https://github.com/apcomar",
-  linkedinUrl: "https://linkedin.com",
+  linkedinUrl: "https://www.linkedin.com/in/arnie-omar-312bab377",
   avatarUrl: "https://github.com/apcomar.png",
 };
 

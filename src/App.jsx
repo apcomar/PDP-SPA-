@@ -50,7 +50,11 @@ export default function App() {
           projects={PROJECTS}
           onSelectProject={(project) => setSelectedProject(project)}
         />
-        <Contact email={PROFILE.email} />
+        <Contact
+          email={PROFILE.email}
+          githubUrl={PROFILE.githubUrl}
+          linkedinUrl={PROFILE.linkedinUrl}
+        />
       </main>
 
       <Footer

@@ -1,6 +1,6 @@
 ﻿import { useState } from "react";
 
-export default function Contact({ email }) {
+export default function Contact({ email, githubUrl, linkedinUrl }) {
   const [form, setForm] = useState({ name: "", message: "" });
   const [status, setStatus] = useState("");
 
@@ -23,8 +23,27 @@ export default function Contact({ email }) {
     <section id="contact" className="py-14 border-t border-slate-200 dark:border-slate-800 max-w-5xl mx-auto px-4">
       <h2 className="text-2xl sm:text-3xl font-bold">Contact</h2>
       <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">
-        Reach out directly at <span className="font-medium">{email}</span> or send a quick note below.
+        Reach out directly at <span className="font-medium">{email}</span>, connect on LinkedIn, or send a quick note below.
       </p>
+
+      <div className="mt-4 flex flex-wrap gap-3">
+        <a
+          href={linkedinUrl}
+          target="_blank"
+          rel="noreferrer"
+          className="px-4 py-2 rounded-lg border border-slate-300 dark:border-slate-700 text-xs font-semibold hover:border-sky-500 hover:text-sky-500 transition-colors"
+        >
+          LinkedIn Profile
+        </a>
+        <a
+          href={githubUrl}
+          target="_blank"
+          rel="noreferrer"
+          className="px-4 py-2 rounded-lg border border-slate-300 dark:border-slate-700 text-xs font-semibold hover:border-sky-500 hover:text-sky-500 transition-colors"
+        >
+          GitHub Profile
+        </a>
+      </div>
 
       <form onSubmit={handleSubmit} className="mt-6 max-w-xl space-y-4">
         <div>
