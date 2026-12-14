@@ -4,7 +4,7 @@
   tagline:
     "Building responsive React web apps, structured databases, and practical workflow tools.",
   location: "Taguig, Metro Manila, Philippines",
-  email: "arnie.omar@example.com",
+  email: "abomar@student.apc.edu.ph",
   githubUrl: "https://github.com/apcomar",
   linkedinUrl: "https://www.linkedin.com/in/arnie-omar-312bab377",
   avatarUrl: `${import.meta.env.BASE_URL}profile.jpg`,
