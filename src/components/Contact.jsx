@@ -23,7 +23,7 @@ export default function Contact({ email, githubUrl, linkedinUrl }) {
     <section id="contact" className="py-14 border-t border-slate-200 dark:border-slate-800 max-w-5xl mx-auto px-4">
       <h2 className="text-2xl sm:text-3xl font-bold">Contact</h2>
       <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">
-        Reach out directly at <span className="font-medium">{email}</span>, connect on LinkedIn, or send a quick note below.
+        Reach out directly at <span className="font-medium">{email}</span>, connect on LinkedIn or GitHub, or send a quick note below.
       </p>
 
       <div className="mt-4 flex flex-wrap gap-3">
