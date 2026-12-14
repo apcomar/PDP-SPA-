@@ -38,7 +38,7 @@ export const PROJECTS = [
       "USERDES focus music and digital art streaming prototype designed in Figma with a persistent now-playing bar, progress scrubbing, volume control, separated Following and Who to Follow flows, and responsive layouts.",
     tech: ["Figma", "UI/UX Design", "React", "Tailwind CSS"],
     repoUrl: "",
-    liveUrl: "https://www.figma.com/make/dP4HbBkt8A4KwZTyZ9fVfW/PROTOTYPE?code-node-id=0-6&fullscreen=1",
+    liveUrl: "https://www.figma.com/proto/OYALScOKy3ZydPzz9PQCK4/Untitled?node-id=51-3158&p=f&t=fjV1N8tUgQiNlbNF-0&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A17&show-proto-sidebar=1&hide-ui=1",
   },
   {
     id: "mini-expense-tracker",
