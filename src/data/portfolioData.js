@@ -7,6 +7,7 @@
   email: "arnie.omar@example.com",
   githubUrl: "https://github.com/apcomar",
   linkedinUrl: "https://linkedin.com",
+  avatarUrl: "https://github.com/apcomar.png",
 };
 
 export const SKILLS = [

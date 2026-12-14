@@ -43,6 +43,7 @@ export default function App() {
           role={PROFILE.role}
           tagline={PROFILE.tagline}
           location={PROFILE.location}
+          avatarUrl={PROFILE.avatarUrl}
         />
         <About skills={SKILLS} />
         <Projects
