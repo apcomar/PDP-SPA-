@@ -53,7 +53,7 @@ export const PROJECTS = [
   {
     id: "hextech-profile-spa",
     title: "Hextech-Themed Developer Profile",
-    category: "WebProg",
+    category: "MobProg",
     summary:
       "Custom React profile build styled with a Hextech theme and structured component layout.",
     tech: ["React", "CSS", "Git"],
